@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Microdata - de una Persona</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    .card { border: 1px solid #ddd; padding: 12px; border-radius: 6px; max-width: 520px; }
+    h3 { margin: 0 0 8px 0; }
+  </style>
+</head>
+<body>
+  <h2>Ficha de Persona</h2>
+
+  <div class="card" itemscope itemtype="http://schema.org/Person">
+    <h3 itemprop="name">María Pérez</h3>
+
+    <p>Profesión: <span itemprop="jobTitle">Desarrolladora Web</span></p>
+
+    <p>Empresa:
+      <span itemprop="worksFor" itemscope itemtype="http://schema.org/Organization">
+        <span itemprop="name">Acme S.A.</span>
+      </span>
+    </p>
+
+    <p>Email: <a href="mailto:maria@ejemplo.com" itemprop="email">maria@ejemplo.com</a></p>
+
+    <p>Teléfono: <span itemprop="telephone">+34 600 000 000</span></p>
+
+    <p>Sobre mí: <span itemprop="description">me gusta los videojuegos, la musica e ir al gym.</span></p>
+  </div>
+
+  <hr />
+  <p>informacion de persona (tipo <code>Person</code>).</p>
+</body>
+</html>
